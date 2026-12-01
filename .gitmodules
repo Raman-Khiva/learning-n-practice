@@ -1,0 +1,6 @@
+[submodule "kubernetis-hands-on"]
+	path = kubernetis-hands-on
+	url = https://github.com/Raman-Khiva/kubernetis-hands-on
+[submodule "rust-excerism"]
+	path = rust-excerism
+	url = https://github.com/Raman-Khiva/rust-excerism

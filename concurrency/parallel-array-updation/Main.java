@@ -6,7 +6,7 @@ import java.util.ArrayList;
 class Adder {
 
     final double mili_factor = 1_000_000_000.0;
-    final int n = 1_000_000_00;
+    final int n = 9_999_999_0;
     Vector<Integer> base_vec;
 
     Adder() {
@@ -52,7 +52,7 @@ class Adder {
             ans.add(0);
         }
 
-        final int thread_count = 3;
+        final int thread_count = 2;
 
         final int window_size = n / thread_count;
 
